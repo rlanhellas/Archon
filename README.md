@@ -5,7 +5,7 @@
 <h1 align="center">Archon</h1>
 
 <p align="center">
-  The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.
+  The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.  
 </p>
 
 <p align="center">
